@@ -208,3 +208,6 @@ sdk-*/
 testing/
 scratch/
 playground/
+
+# Claude Code
+.claude/
